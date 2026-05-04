@@ -137,7 +137,7 @@ const updateStudent = () => {
     <input type="text" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" value={address} onChange={(e) => setAddress(e.target.value)}/>
    
   </div>
-  {updateMode?(<button type="button" className="btn btn-warning" onClick={updateStudent}>Update Student </button>):
+  {updateMode?(<button type="button" className="btn btn-warning" onClick={updateStudent}> edit Update Student </button>):
     (<button type="submit" class="btn btn-primary" onClick={addStudent}>Add student</button>)}
 
 </form>
